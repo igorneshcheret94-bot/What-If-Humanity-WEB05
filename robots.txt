@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://igorneshcheret94-bot.github.io/What-If-Humanity-WEB05/sitemap.xml
