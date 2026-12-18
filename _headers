@@ -4,15 +4,31 @@
   Referrer-Policy: no-referrer
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=()
   Cache-Control: public, max-age=0, must-revalidate
+/
+  Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
 /index.html
+  Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+/en
   Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
 /en.html
   Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+/el
+  Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
 /el.html
   Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+/demos/cafe
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-5JUVCDPellxL7JZRa9cMnkIvZ/smfGW9cgocmLQYkmM='; style-src 'self' 'sha256-LtDpxKvqjdOoFQA43+UXPAgZI2Ta3t+GLWtY31G/mBU=' 'sha256-0mZm4Y7gQI0V764Wol4O0PCUNv3Kk9uOWWNGWfk+JK4='; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
 /demos/cafe.html
   Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-5JUVCDPellxL7JZRa9cMnkIvZ/smfGW9cgocmLQYkmM='; style-src 'self' 'sha256-LtDpxKvqjdOoFQA43+UXPAgZI2Ta3t+GLWtY31G/mBU=' 'sha256-0mZm4Y7gQI0V764Wol4O0PCUNv3Kk9uOWWNGWfk+JK4='; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+/demos/repair
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-vzge7waCr4DHN2PiG3Yvy6dUFtZ8RLTF+Prmlm+g5Js='; style-src 'self' 'sha256-S3sJQ8YRTFMhPvumQlZf3GHC327Gp1PrThwtWLuGE1k=' 'sha256-0mZm4Y7gQI0V764Wol4O0PCUNv3Kk9uOWWNGWfk+JK4='; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
 /demos/repair.html
   Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-vzge7waCr4DHN2PiG3Yvy6dUFtZ8RLTF+Prmlm+g5Js='; style-src 'self' 'sha256-S3sJQ8YRTFMhPvumQlZf3GHC327Gp1PrThwtWLuGE1k=' 'sha256-0mZm4Y7gQI0V764Wol4O0PCUNv3Kk9uOWWNGWfk+JK4='; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+/demos/cleaning
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-3QBDWQqp3jky/w2R4PF9rtIbXhn4vXAqXDfZZoy4HVk='; style-src 'self' 'sha256-ddWlbPuLv8WObjfmDsH7XSImpGfhLiGD7yIbucPgL/g=' 'sha256-0mZm4Y7gQI0V764Wol4O0PCUNv3Kk9uOWWNGWfk+JK4='; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
 /demos/cleaning.html
   Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-3QBDWQqp3jky/w2R4PF9rtIbXhn4vXAqXDfZZoy4HVk='; style-src 'self' 'sha256-ddWlbPuLv8WObjfmDsH7XSImpGfhLiGD7yIbucPgL/g=' 'sha256-0mZm4Y7gQI0V764Wol4O0PCUNv3Kk9uOWWNGWfk+JK4='; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+/404
+  Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
+/404.html
+  Content-Security-Policy: default-src 'none'; script-src 'self' ; style-src 'self' ; img-src 'self' data:; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
