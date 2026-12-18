@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1f3b2d">
+  <meta name="description" content="OLIVA Mediterranean Kitchen portfolio demo by IT & AI Studio.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="OLIVA — Mediterranean Kitchen">
+  <meta property="og:description" content="Responsive restaurant website portfolio demo.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <title>OLIVA | Mediterranean Kitchen</title>
+  <link rel="icon" href="../icon.svg">
+  <style>
+    :root{--ink:#183127;--olive:#355441;--deep:#17372a;--cream:#f7f4eb;--warm:#efe7d5;--gold:#c6a867;--muted:#667269;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--cream);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button,a,input,select,textarea{touch-action:manipulation}
+    img{display:block;max-width:100%}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:Georgia,"Times New Roman",serif}h1{font-size:clamp(48px,8vw,92px);line-height:.95;letter-spacing:-.055em}h2{font-size:clamp(34px,5vw,58px);line-height:1.05;letter-spacing:-.035em}h3{font-size:22px;line-height:1.2}:focus-visible{outline:3px solid #e2c487;outline-offset:4px}[hidden]{display:none!important}
+    .demo-bar{background:#eadbb9;color:#4a3a20;text-align:center;padding:9px 16px;font-size:12px;font-weight:700}
+    .nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:18px;max-width:1180px;margin:auto;padding:0 24px}.nav-wrap{position:sticky;top:0;z-index:30;background:rgba(247,244,235,.94);border-bottom:1px solid rgba(53,84,65,.12);backdrop-filter:blur(12px)}
+    .brand{font:700 26px Georgia,serif;letter-spacing:.16em}.brand i{font-style:normal;color:#b28b49}.nav-links{display:flex;align-items:center;gap:24px}.nav-links a{font-size:14px;font-weight:700}.lang-button,.btn,.filter{min-height:44px;border-radius:999px}
+    .lang-button{border:1px solid #bfc8be;background:transparent;padding:8px 12px;font-weight:800}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border:0;background:var(--olive);color:#fff;font-weight:800}.btn-secondary{background:rgba(255,255,255,.92);color:var(--ink)}.btn:hover,.filter.active{background:var(--deep)}
+    .hero{min-height:650px;display:grid;align-items:end;position:relative;color:#fff;background:#17372a;overflow:hidden}.hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,43,32,.94),rgba(20,43,32,.38) 68%,rgba(20,43,32,.12))}
+    .hero-inner{position:relative;z-index:2;width:min(1180px,100%);margin:auto;padding:100px 24px}.hero-copy{max-width:700px}.eyebrow{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}.hero h1{margin:18px 0}.hero-lead{max-width:590px;font-size:19px;color:#f3efe4}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .container{max-width:1180px;margin:auto;padding:92px 24px}.intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.intro-photo{border-radius:240px 240px 10px 10px;height:470px;width:100%;object-fit:cover}.lead{color:var(--muted);font-size:17px;line-height:1.85}.section-head{margin-bottom:28px}.section-head h2{margin:8px 0 12px}.section-head p{max-width:680px}
+    .filters{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0}.filter{border:1px solid #ccd3c7;background:transparent;padding:10px 18px;color:var(--ink);font-weight:800}.filter.active{color:#fff;border-color:var(--deep)}
+    .dishes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.dish{overflow:hidden;background:#fff;border:1px solid #e4e5dc;border-radius:18px}.dish-image{width:100%;height:220px;object-fit:cover}.dish-body{padding:20px}.dish h3{margin-bottom:7px}.dish p{min-height:52px;color:var(--muted);font-size:14px}.dish-bottom{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-top:16px}.price{font-size:20px;font-weight:900;color:var(--olive)}
+    .gallery-grid{display:grid;grid-template-columns:1.25fr .75fr .75fr;gap:14px}.gallery-grid img{width:100%;height:300px;object-fit:cover;border-radius:10px}.gallery-grid img:first-child{height:420px}.gallery-grid{align-items:center}
+    .booking{background:#e6ecdf}.booking-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}.form{background:#fff;border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-size:13px;font-weight:850;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;min-height:48px;border:1px solid #ccd5c8;border-radius:8px;padding:10px;background:#fff}.field.full{grid-column:1/-1}.notice{grid-column:1/-1;color:var(--olive);font-weight:800;min-height:24px}.form .btn{grid-column:1/-1;width:100%}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.contact-card{border:1px solid #dde1d7;border-radius:16px;padding:22px;background:#fff}.contact-card p{color:var(--muted)}.footer{background:#17372a;color:#edf3e9;padding:48px 24px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.footer p{color:#cad7cb}
+    @media(max-width:900px){.dishes{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-grid{grid-template-columns:1fr 1fr}.gallery-grid img:first-child{grid-column:1/-1;height:340px}.booking-grid{grid-template-columns:1fr}}
+    @media(max-width:680px){.nav{height:68px;padding-inline:16px}.nav-links a{display:none}.nav-links{gap:8px}.brand{font-size:21px}.hero{min-height:560px}.hero-inner{padding:70px 16px}.hero h1{font-size:48px}.hero-lead{font-size:16px}.container{padding:64px 16px}.intro{grid-template-columns:1fr;gap:28px}.intro-photo{height:320px}.dishes{grid-template-columns:1fr}.dish-image{height:230px}.gallery-grid{grid-template-columns:1fr}.gallery-grid img,.gallery-grid img:first-child{height:260px;grid-column:auto}.form{grid-template-columns:1fr;padding:18px}.field.full,.form .btn,.notice{grid-column:1}.contact-grid{grid-template-columns:1fr}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="demo-bar" data-i18n="demo">Portfolio concept — fictional restaurant. Booking requests are not sent.</div>
+  <div class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="OLIVA home">OLI<i>V</i>A</a>
+      <div class="nav-links">
+        <a href="#story" data-i18n="storyNav">Story</a>
+        <a href="#menu" data-i18n="menuNav">Menu</a>
+        <a href="#gallery" data-i18n="galleryNav">Gallery</a>
+        <a href="#contact" data-i18n="contactNav">Contact</a>
+      </div>
+      <button class="lang-button" id="language" type="button" aria-label="Change language">EN</button>
+    </nav>
+  </div>
+  <main id="top">
+    <section class="hero">
+      <img class="hero-image" src="assets/hero.jpg" alt="Mediterranean restaurant interior">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow" data-i18n="heroEyebrow">MEDITERRANEAN KITCHEN</div>
+          <h1 data-i18n="heroTitle">Taste the coast.</h1>
+          <p class="hero-lead" data-i18n="heroText">Seasonal Mediterranean ingredients, warm hospitality and evenings made to be shared.</p>
+          <div class="hero-actions"><a class="btn btn-secondary" href="#menu" data-i18n="menuAction">Explore menu</a><a class="btn" href="#booking" data-i18n="bookAction">Preview booking</a></div>
+        </div>
+      </div>
+    </section>
+    <section class="container intro" id="story">
+      <div>
+        <div class="eyebrow" data-i18n="storyEyebrow">OUR STORY</div>
+        <h2 data-i18n="storyTitle">The table is at the heart.</h2>
+        <p class="lead" data-i18n="storyText">OLIVA is a fictional Mediterranean restaurant concept inspired by coastal produce, generous sharing plates and relaxed evenings. The visual identity is designed as a polished portfolio example.</p>
+      </div>
+      <img class="intro-photo" loading="lazy" src="assets/story.jpg" alt="Elegant restaurant dining table">
+    </section>
+    <section class="container" id="menu">
+      <div class="section-head"><div class="eyebrow" data-i18n="menuEyebrow">MENU</div><h2 data-i18n="menuTitle">A taste for every moment</h2><p class="lead" data-i18n="menuText">Prices are demonstrative and belong to the fictional OLIVA concept.</p></div>
+      <div class="filters" role="group" aria-label="Menu categories">
+        <button class="filter active" type="button" data-filter="all" data-i18n="all">All</button>
+        <button class="filter" type="button" data-filter="starter" data-i18n="starters">Starters</button>
+        <button class="filter" type="button" data-filter="main" data-i18n="mains">Main plates</button>
+        <button class="filter" type="button" data-filter="dessert" data-i18n="desserts">Desserts</button>
+      </div>
+      <div class="dishes" id="dishes"></div>
+    </section>
+    <section class="container" id="gallery">
+      <div class="section-head"><div class="eyebrow" data-i18n="galleryEyebrow">ATMOSPHERE</div><h2 data-i18n="galleryTitle">Made for slow evenings</h2></div>
+      <div class="gallery-grid">
+        <img loading="lazy" src="assets/gallery-1.jpg" alt="Restaurant dining room">
+        <img loading="lazy" src="assets/gallery-2.jpg" alt="Mediterranean food selection">
+        <img loading="lazy" src="assets/gallery-3.jpg" alt="Fresh seasonal dish">
+      </div>
+    </section>
+    <section class="booking" id="booking">
+      <div class="container booking-grid">
+        <div><div class="eyebrow" data-i18n="bookingEyebrow">BOOKING PREVIEW</div><h2 data-i18n="bookingTitle">Plan your evening</h2><p class="lead" data-i18n="bookingText">This is an interface demonstration. No reservation is sent and no personal data is transmitted.</p></div>
+        <form class="form" id="reservation">
+          <div class="field"><label for="guest" data-i18n="name">Name</label><input id="guest" name="guest" required autocomplete="name"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"></div>
+          <div class="field"><label for="date" data-i18n="date">Date</label><input id="date" name="date" type="date" required></div>
+          <div class="field"><label for="time" data-i18n="time">Time</label><select id="time" name="time" required><option value="">—</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></div>
+          <div class="field full"><label for="people" data-i18n="guests">Guests</label><select id="people" name="people" required><option value="">—</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+          <button class="btn" type="submit" data-i18n="previewButton">Preview reservation</button>
+          <div class="notice" id="notice" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+    <section class="container" id="contact">
+      <div class="section-head"><div class="eyebrow" data-i18n="contactEyebrow">CONCEPT CONTACT</div><h2 data-i18n="contactTitle">A fictional location</h2></div>
+      <div class="contact-grid">
+        <article class="contact-card"><h3 data-i18n="addressTitle">Address</h3><p data-i18n="address">Fictional showcase address · Cyprus</p></article>
+        <article class="contact-card"><h3 data-i18n="studioTitle">IT & AI Studio</h3><p data-i18n="studioText">For a real restaurant website, use the project enquiry link in the main portfolio.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="footer-inner"><div><div class="brand">OLI<i>V</i>A</div><p data-i18n="footer">Fictional restaurant concept by IT & AI Studio.</p></div><a href="../index.html" data-i18n="back">Back to portfolio</a></div></footer>
+  <script>
+    const copy={
+      en:{demo:"Portfolio concept — fictional restaurant. Booking requests are not sent.",storyNav:"Story",menuNav:"Menu",galleryNav:"Gallery",contactNav:"Contact",heroEyebrow:"MEDITERRANEAN KITCHEN",heroTitle:"Taste the coast.",heroText:"Seasonal Mediterranean ingredients, warm hospitality and evenings made to be shared.",menuAction:"Explore menu",bookAction:"Preview booking",storyEyebrow:"OUR STORY",storyTitle:"The table is at the heart.",storyText:"OLIVA is a fictional Mediterranean restaurant concept inspired by coastal produce, generous sharing plates and relaxed evenings.",menuEyebrow:"MENU",menuTitle:"A taste for every moment",menuText:"Prices are demonstrative and belong to the fictional OLIVA concept.",all:"All",starters:"Starters",mains:"Main plates",desserts:"Desserts",galleryEyebrow:"ATMOSPHERE",galleryTitle:"Made for slow evenings",bookingEyebrow:"BOOKING PREVIEW",bookingTitle:"Plan your evening",bookingText:"This is an interface demonstration. No reservation is sent and no personal data is transmitted.",name:"Name",date:"Date",time:"Time",guests:"Guests",previewButton:"Preview reservation",contactEyebrow:"CONCEPT CONTACT",contactTitle:"A fictional location",addressTitle:"Address",address:"Fictional showcase address · Cyprus",studioTitle:"IT & AI Studio",studioText:"For a real restaurant website, use the project enquiry link in the main portfolio.",footer:"Fictional restaurant concept by IT & AI Studio.",back:"Back to portfolio",success:"Demo complete — no reservation was created.",starter:"Starter",main:"Main plate",dessert:"Dessert"},
+      ru:{demo:"Демонстрационный проект — вымышленный ресторан. Бронирования не отправляются.",storyNav:"История",menuNav:"Меню",galleryNav:"Галерея",contactNav:"Контакты",heroEyebrow:"СРЕДИЗЕМНОМОРСКАЯ КУХНЯ",heroTitle:"Вкус побережья.",heroText:"Сезонные продукты Средиземноморья, тёплый приём и вечера, созданные для общения.",menuAction:"Посмотреть меню",bookAction:"Форма бронирования",storyEyebrow:"НАША ИСТОРИЯ",storyTitle:"Главное — общий стол.",storyText:"OLIVA — вымышленная концепция средиземноморского ресторана. Сайт демонстрирует тёплый интерьер, сезонное меню и удобный интерфейс.",menuEyebrow:"МЕНЮ",menuTitle:"Вкус на каждый момент",menuText:"Цены условные и относятся к вымышленной концепции OLIVA.",all:"Все",starters:"Закуски",mains:"Основные",desserts:"Десерты",galleryEyebrow:"АТМОСФЕРА",galleryTitle:"Для неспешных вечеров",bookingEyebrow:"ДЕМО БРОНИРОВАНИЯ",bookingTitle:"Запланируйте вечер",bookingText:"Это интерфейс-демоверсия. Бронирование не отправляется, персональные данные никуда не передаются.",name:"Имя",date:"Дата",time:"Время",guests:"Гостей",previewButton:"Проверить бронь",contactEyebrow:"КОНТАКТ ДЕМО",contactTitle:"Вымышленная локация",addressTitle:"Адрес",address:"Вымышленный адрес для демонстрации · Кипр",studioTitle:"IT & AI Studio",studioText:"Для настоящего сайта ресторана используйте ссылку в основном портфолио.",footer:"Вымышленный концепт ресторана от IT & AI Studio.",back:"Вернуться в портфолио",success:"Демо завершено — бронирование не создано.",starter:"Закуска",main:"Основное",dessert:"Десерт"},
+      el:{demo:"Δείγμα χαρτοφυλακίου — φανταστικό εστιατόριο. Δεν αποστέλλονται κρατήσεις.",storyNav:"Ιστορία",menuNav:"Μενού",galleryNav:"Γκαλερί",contactNav:"Επικοινωνία",heroEyebrow:"ΜΕΣΟΓΕΙΑΚΗ ΚΟΥΖΙΝΑ",heroTitle:"Η γεύση της ακτής.",heroText:"Εποχικά μεσογειακά υλικά, ζεστή φιλοξενία και βραδιές για κοινή στιγμή.",menuAction:"Προβολή μενού",bookAction:"Δείγμα κράτησης",storyEyebrow:"Η ΙΣΤΟΡΙΑ ΜΑΣ",storyTitle:"Το τραπέζι είναι στο κέντρο.",storyText:"Το OLIVA είναι φανταστικό μεσογειακό εστιατόριο για δείγμα σχεδιασμού.",menuEyebrow:"ΜΕΝΟΥ",menuTitle:"Μια γεύση για κάθε στιγμή",menuText:"Οι τιμές είναι ενδεικτικές για τη φανταστική έννοια OLIVA.",all:"Όλα",starters:"Ορεκτικά",mains:"Κυρίως",desserts:"Επιδόρπια",galleryEyebrow:"ΑΤΜΟΣΦΑΙΡΑ",galleryTitle:"Για αργές βραδιές",bookingEyebrow:"ΔΕΙΓΜΑ ΚΡΑΤΗΣΗΣ",bookingTitle:"Σχεδιάστε τη βραδιά σας",bookingText:"Αυτό είναι διεπαφή επίδειξης. Δεν αποστέλλεται κράτηση ούτε προσωπικά δεδομένα.",name:"Όνομα",date:"Ημερομηνία",time:"Ώρα",guests:"Άτομα",previewButton:"Προεπισκόπηση κράτησης",contactEyebrow:"ΕΠΙΚΟΙΝΩΝΙΑ ΔΕΙΓΜΑΤΟΣ",contactTitle:"Φανταστική τοποθεσία",addressTitle:"Διεύθυνση",address:"Φανταστική διεύθυνση παρουσίασης · Κύπρος",studioTitle:"IT & AI Studio",studioText:"Για πραγματική ιστοσελίδα εστιατορίου, χρησιμοποιήστε τη σύνδεση του χαρτοφυλακίου.",footer:"Φανταστικό εστιατόριο από το IT & AI Studio.",back:"Επιστροφή στο χαρτοφυλάκιο",success:"Ολοκληρώθηκε — δεν δημιουργήθηκε κράτηση.",starter:"Ορεκτικό",main:"Κυρίως",dessert:"Επιδόρπιο"}
+    };
+    const dishes=[
+      {category:"starter",price:"9.50",image:"assets/dish-1.jpg",name:{en:"Greek Garden",ru:"Греческий сад",el:"Ελληνικός κήπος"},desc:{en:"Tomato, cucumber, feta and herbs.",ru:"Помидор, огурец, фета и зелень.",el:"Ντομάτα, αγγούρι, φέτα και μυρωδικά"}},
+      {category:"starter",price:"8.50",image:"assets/dish-2.jpg",name:{en:"Warm Oliva Bread",ru:"Тёплый хлеб OLIVA",el:"Ζεστό ψωμί OLIVA"},desc:{en:"Wood-fired bread, olive oil and herbs.",ru:"Хлеб из печи, оливковое масло и травы.",el:"Ψωμί φούρνου, ελαιόλαδο και μυρωδικά"}},
+      {category:"main",price:"19.50",image:"assets/dish-3.jpg",name:{en:"Coastal Catch",ru:"Улов побережья",el:"Το ψάρι της ακτής"},desc:{en:"Seasonal fish, lemon and vegetables.",ru:"Сезонная рыба, лимон и овощи.",el:"Εποχικός ψάρι, λεμόνι και λαχανικά"}},
+      {category:"main",price:"17.00",image:"assets/dish-4.jpg",name:{en:"Garden Pasta",ru:"Паста из сада",el:"Ζυμαρικά κήπου"},desc:{en:"Fresh pasta, basil and aged cheese.",ru:"Свежая паста, базилик и выдержанный сыр.",el:"Φρέσκα ζυμαρικά, βασιλικό και τυρί"}},
+      {category:"main",price:"21.50",image:"assets/dish-5.jpg",name:{en:"Oliva Grill",ru:"Гриль OLIVA",el:"Σχάρα OLIVA"},desc:{en:"Chargrilled selection with seasonal sides.",ru:"Блюдо на гриле с сезонным гарниром.",el:"Πιάτο σχάρας με εποχικές πλευρές"}},
+      {category:"dessert",price:"8.50",image:"assets/dish-6.jpg",name:{en:"Honey Semolina",ru:"Медовая манная сладость",el:"Σιμιγδαλένιο μέλι"},desc:{en:"Warm citrus semolina, yogurt and honey.",ru:"Тёплая цитрусовая манная сладость.",el:"Χλιαρό σιμιγδάλι, γιαούρτι και μέλι"}}
+    ];
+    let lang=new URLSearchParams(location.search).get("lang"); if(!["ru","en","el"].includes(lang))lang="en";
+    const tr=()=>copy[lang];
+    function render(){
+      document.documentElement.lang=lang;
+      document.getElementById("language").textContent=lang.toUpperCase();
+      document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(tr()[key])el.textContent=tr()[key]});
+      const box=document.getElementById("dishes");
+      box.innerHTML=dishes.filter(d=>activeFilter==="all"||d.category===activeFilter).map(d=>`
+        <article class="dish">
+          <img class="dish-image" loading="lazy" src="${d.image}" alt="${d.name[lang]}">
+          <div class="dish-body"><h3>${d.name[lang]}</h3><p>${d.desc[lang]}</p><div class="dish-bottom"><span class="price">€${d.price}</span></div></div>
+        </article>`).join("");
+    }
+    let activeFilter="all";
+    document.getElementById("language").addEventListener("click",()=>{lang=lang==="en"?"ru":lang==="ru"?"el":"en";history.replaceState(null,"",location.pathname+"?lang="+lang+location.hash);render()});
+    document.querySelectorAll(".filter").forEach(button=>button.addEventListener("click",()=>{activeFilter=button.dataset.filter;document.querySelectorAll(".filter").forEach(b=>{b.classList.toggle("active",b===button);b.setAttribute("aria-pressed",String(b===button))});render()}));
+    const date=document.getElementById("date");const today=new Date(Date.now()-new Date().getTimezoneOffset()*60000).toISOString().slice(0,10);date.min=today;
+    document.getElementById("reservation").addEventListener("submit",event=>{
+      event.preventDefault();
+      const message={en:"Demo complete — no reservation was created.",ru:"Демо завершено — бронирование не создано.",el:"Το δείγμα ολοκληρώθηκε — δεν δημιουργήθηκε κράτηση."};
+      document.getElementById("notice").textContent=message[lang];
+    });
+    render();
+  </script>
+</body>
+</html>
